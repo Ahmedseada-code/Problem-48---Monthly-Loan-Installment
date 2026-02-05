@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Problem #48 - Monthly Loan Installment/Problem #48 - Monthly Loan Installment.vcxproj" />
+</Solution>
